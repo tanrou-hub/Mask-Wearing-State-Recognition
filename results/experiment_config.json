@@ -1,0 +1,35 @@
+{
+  "dataset_total_images": 12724,
+  "sample_size": 5000,
+  "sampling_seed": 2026,
+  "random_seeds": [
+    42,
+    123,
+    2025
+  ],
+  "split": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "image_size": [
+    128,
+    128
+  ],
+  "svm_conditions": [
+    "HOG",
+    "LBP",
+    "HOG+LBP"
+  ],
+  "neural_methods": [
+    "MLP",
+    "MobileNetV2",
+    "MobileNetV2+CBAM"
+  ],
+  "cnn_backbone": "ImageNet-pretrained MobileNetV2, frozen",
+  "cnn_max_epochs": 12,
+  "mlp_max_epochs": 30,
+  "cnn_batch_size": 32,
+  "mlp_batch_size": 64,
+  "runs": 18
+}

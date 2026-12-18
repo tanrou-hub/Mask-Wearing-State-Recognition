@@ -1,0 +1,21 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Dataset images are not distributed in this repository
+/dataset/*
+!/dataset/README.md
+
+# Runtime outputs and caches
+/results_seed_runs/
+/checkpoints/
+/cache/
+*.weights.h5
+*.keras
+*.h5
+*.joblib
+*.log
+*.tmp

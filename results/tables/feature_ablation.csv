@@ -1,0 +1,7 @@
+feature_condition,accuracy,macro_recall,macro_f1
+HOG,0.99,0.98,0.99
+LBP,0.52,0.49,0.43
+HOG+LBP,0.99,0.98,0.99
+HOG+LBP+Hu,0.97,0.89,0.92
+HOG+LBP+DCT,0.97,0.89,0.92
+HOG+LBP+Wavelet,0.97,0.88,0.92
